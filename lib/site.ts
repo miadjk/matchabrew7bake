@@ -30,7 +30,6 @@ export const site = {
   phone: { label: "0930 433 9852", href: "tel:+639304339852" },
   facebook: "https://www.facebook.com/profile.php?id=61560723189147",
   messenger: "https://m.me/61560723189147",
-  orderOnline: "https://www.servdph.com/r/matcha-brew-and-bake",
 
   delivery: {
     hours: "10:30 AM to 12:00 midnight",
@@ -50,15 +49,17 @@ export const site = {
      * 4. Paste them between the quotes below.
      *
      * Both the map and the "Get directions" buttons will then use the pin.
-     * Leave it empty ("") to keep using the search above.
+     * Leave it empty ("") to use the search above instead.
+     *
+     * The pin below is on the National Highway, right in front of D'Coastal Compound.
      */
-    pin: "",
+    pin: "6.94525, 126.25370",
   },
 } as const;
 
 const mapTarget = encodeURIComponent(site.map.pin || site.map.query);
 
-export const mapEmbedUrl = `https://www.google.com/maps?q=${mapTarget}&z=16&output=embed`;
+export const mapEmbedUrl = `https://www.google.com/maps?q=${mapTarget}&z=18&output=embed`;
 export const directionsUrl = `https://www.google.com/maps/dir/?api=1&destination=${mapTarget}`;
 
 export const navLinks = [
@@ -68,3 +69,6 @@ export const navLinks = [
   { id: "snaps", label: "Snaps" },
   { id: "visit", label: "Visit" },
 ] as const;
+
+/** The header leaves Snaps out. It still has its section and a footer link. */
+export const headerLinks = navLinks.filter((link) => link.id !== "snaps");
