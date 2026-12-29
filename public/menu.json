@@ -1,0 +1,1114 @@
+[
+  {
+    "category": "Pasta",
+    "name": "Carbonara",
+    "description": "",
+    "price": 180,
+    "soldOut": false,
+    "image": "images/pasta/carbonara.jpg"
+  },
+  {
+    "category": "Pasta",
+    "name": "Creamy Tuna Pasta",
+    "description": "",
+    "price": 180,
+    "soldOut": false,
+    "image": "images/pasta/creamy-tuna-pasta.jpg"
+  },
+  {
+    "category": "Pasta",
+    "name": "Puttanesca Pasta",
+    "description": "",
+    "price": 190,
+    "soldOut": false,
+    "image": "images/pasta/puttanesca-pasta.jpg"
+  },
+  {
+    "category": "Pasta",
+    "name": "Dried Tomato Pasta",
+    "description": "",
+    "price": 190,
+    "soldOut": false,
+    "image": "images/pasta/dried-tomato-pasta.jpg"
+  },
+  {
+    "category": "Pasta",
+    "name": "Spaghetti Bolognese",
+    "description": "",
+    "price": 200,
+    "soldOut": false,
+    "image": "images/pasta/spaghetti-bolognese.jpg"
+  },
+  {
+    "category": "Pasta",
+    "name": "Chicken Alfredo Pasta",
+    "description": "",
+    "price": 180,
+    "soldOut": false,
+    "image": "images/pasta/chicken-alfredo-pasta.jpg"
+  },
+  {
+    "category": "Pasta",
+    "name": "Shrimp Alfredo Pasta",
+    "description": "",
+    "price": 190,
+    "soldOut": false,
+    "image": "images/pasta/shrimp-alfredo-pasta.jpg"
+  },
+  {
+    "category": "Pasta",
+    "name": "Beef Alfredo Pasta",
+    "description": "",
+    "price": 210,
+    "soldOut": false,
+    "image": "images/pasta/beef-alfredo-pasta.jpg"
+  },
+  {
+    "category": "Waffles",
+    "name": "Biscoff Waffle",
+    "description": "",
+    "price": 185,
+    "soldOut": false,
+    "image": "images/waffles/biscoff-waffle.jpg"
+  },
+  {
+    "category": "Waffles",
+    "name": "Chocolate Waffle",
+    "description": "",
+    "price": 165,
+    "soldOut": false,
+    "image": "images/waffles/chocolate-waffle.jpg"
+  },
+  {
+    "category": "Waffles",
+    "name": "Oreo Waffle",
+    "description": "",
+    "price": 175,
+    "soldOut": false,
+    "image": "images/waffles/oreo-waffle.jpg"
+  },
+  {
+    "category": "Waffles",
+    "name": "Blueberry Waffle",
+    "description": "",
+    "price": 175,
+    "soldOut": false,
+    "image": "images/waffles/blueberry-waffle.jpg"
+  },
+  {
+    "category": "Dessert",
+    "name": "Banana Pudding Ice Cream",
+    "description": "",
+    "price": 165,
+    "soldOut": false,
+    "image": null
+  },
+  {
+    "category": "Dessert",
+    "name": "Banana Pudding Biscoff",
+    "description": "",
+    "price": 185,
+    "soldOut": false,
+    "image": null
+  },
+  {
+    "category": "Dessert",
+    "name": "Banana Pudding Affogato",
+    "description": "",
+    "price": 125,
+    "soldOut": false,
+    "image": null
+  },
+  {
+    "category": "Dessert",
+    "name": "Affogato",
+    "description": "",
+    "price": 110,
+    "soldOut": false,
+    "image": null
+  },
+  {
+    "category": "Snacks",
+    "name": "Beef Nachos Overload",
+    "description": "",
+    "price": 225,
+    "soldOut": false,
+    "image": "images/snacks/beef-nachos-overload.jpg"
+  },
+  {
+    "category": "Snacks",
+    "name": "Fries Regular",
+    "description": "",
+    "price": 85,
+    "soldOut": false,
+    "image": null
+  },
+  {
+    "category": "Snacks",
+    "name": "Fries Overload",
+    "description": "",
+    "price": 225,
+    "soldOut": false,
+    "image": null
+  },
+  {
+    "category": "Snacks",
+    "name": "Beef Quesadilla",
+    "description": "",
+    "price": 225,
+    "soldOut": false,
+    "image": "images/snacks/beef-quesadilla.jpg"
+  },
+  {
+    "category": "Snacks",
+    "name": "Churros Classic",
+    "description": "",
+    "price": 85,
+    "soldOut": false,
+    "image": "images/snacks/churros-classic.jpg"
+  },
+  {
+    "category": "Snacks",
+    "name": "Churros Matcha",
+    "description": "",
+    "price": 100,
+    "soldOut": false,
+    "image": null
+  },
+  {
+    "category": "Snacks",
+    "name": "Egg Burger Buy 1 Take 1",
+    "description": "",
+    "price": 95,
+    "soldOut": false,
+    "image": null
+  },
+  {
+    "category": "Snacks",
+    "name": "Lumpia (3 pcs)",
+    "description": "",
+    "price": 85,
+    "soldOut": false,
+    "image": "images/snacks/lumpia-3-pcs.jpg"
+  },
+  {
+    "category": "Snacks",
+    "name": "Empanada (3 pcs)",
+    "description": "",
+    "price": 85,
+    "soldOut": false,
+    "image": null
+  },
+  {
+    "category": "Snacks",
+    "name": "Fried Siomai (8pcs)",
+    "description": "",
+    "price": 75,
+    "soldOut": false,
+    "image": "images/snacks/fried-siomai-8pcs.jpg"
+  },
+  {
+    "category": "Snacks",
+    "name": "Mojos",
+    "description": "",
+    "price": 165,
+    "soldOut": false,
+    "image": "images/snacks/mojos.jpg"
+  },
+  {
+    "category": "Snacks",
+    "name": "Flavored Fries BBQ",
+    "description": "",
+    "price": 120,
+    "soldOut": false,
+    "image": null
+  },
+  {
+    "category": "Snacks",
+    "name": "Flavored Fries Sour Cream",
+    "description": "",
+    "price": 120,
+    "soldOut": false,
+    "image": null
+  },
+  {
+    "category": "Snacks",
+    "name": "Flavored Fries Cheese",
+    "description": "",
+    "price": 120,
+    "soldOut": false,
+    "image": null
+  },
+  {
+    "category": "Snacks",
+    "name": "Fish and Chips",
+    "description": "",
+    "price": 175,
+    "soldOut": false,
+    "image": null
+  },
+  {
+    "category": "Snacks",
+    "name": "Beef Burger with Cheese",
+    "description": "",
+    "price": 125,
+    "soldOut": false,
+    "image": null
+  },
+  {
+    "category": "Unli Rice",
+    "name": "Beef Shank",
+    "description": "",
+    "price": 285,
+    "soldOut": false,
+    "image": "images/unli-rice/beef-shank.jpg"
+  },
+  {
+    "category": "Unli Rice",
+    "name": "Breaded Fried Shrimp",
+    "description": "",
+    "price": 185,
+    "soldOut": false,
+    "image": "images/unli-rice/breaded-fried-shrimp.jpg"
+  },
+  {
+    "category": "Unli Rice",
+    "name": "Chicken Inasal",
+    "description": "Available from 11am-9pm daily",
+    "price": 185,
+    "soldOut": false,
+    "image": "images/unli-rice/chicken-inasal.jpg"
+  },
+  {
+    "category": "Unli Rice",
+    "name": "Chicken Ala King",
+    "description": "Available from 11am-9pm daily",
+    "price": 185,
+    "soldOut": false,
+    "image": "images/unli-rice/chicken-ala-king.jpg"
+  },
+  {
+    "category": "Unli Rice",
+    "name": "Fried Bangus",
+    "description": "",
+    "price": 175,
+    "soldOut": false,
+    "image": "images/unli-rice/fried-bangus.jpg"
+  },
+  {
+    "category": "Rice Bowls",
+    "name": "Beef Mushroom",
+    "description": "",
+    "price": 165,
+    "soldOut": false,
+    "image": "images/rice-bowls/beef-mushroom.jpg"
+  },
+  {
+    "category": "Rice Bowls",
+    "name": "Chicken Asado",
+    "description": "",
+    "price": 145,
+    "soldOut": false,
+    "image": "images/rice-bowls/chicken-asado.jpg"
+  },
+  {
+    "category": "Rice Bowls",
+    "name": "Beef Salpicao",
+    "description": "",
+    "price": 185,
+    "soldOut": false,
+    "image": "images/rice-bowls/beef-salpicao.jpg"
+  },
+  {
+    "category": "Rice Bowls",
+    "name": "Pepper Garlic Beef",
+    "description": "",
+    "price": 185,
+    "soldOut": false,
+    "image": "images/rice-bowls/pepper-garlic-beef.jpg"
+  },
+  {
+    "category": "Rice Bowls",
+    "name": "Beef Steak",
+    "description": "",
+    "price": 185,
+    "soldOut": false,
+    "image": "images/rice-bowls/beef-steak.jpg"
+  },
+  {
+    "category": "Rice Bowls",
+    "name": "Beef Nilagpad",
+    "description": "",
+    "price": 185,
+    "soldOut": false,
+    "image": null
+  },
+  {
+    "category": "Rice Bowls",
+    "name": "Beef Curry",
+    "description": "",
+    "price": 185,
+    "soldOut": false,
+    "image": null
+  },
+  {
+    "category": "Rice Bowls",
+    "name": "Beef Caldereta",
+    "description": "",
+    "price": 185,
+    "soldOut": false,
+    "image": null
+  },
+  {
+    "category": "Flavored Wings",
+    "name": "Teriyaki",
+    "description": "",
+    "price": 125,
+    "soldOut": false,
+    "image": "images/flavored-wings/teriyaki.jpg"
+  },
+  {
+    "category": "Flavored Wings",
+    "name": "Honey Chicken",
+    "description": "",
+    "price": 125,
+    "soldOut": false,
+    "image": "images/flavored-wings/honey-chicken.jpg"
+  },
+  {
+    "category": "Flavored Wings",
+    "name": "Honey Butter Chicken Wings",
+    "description": "",
+    "price": 125,
+    "soldOut": false,
+    "image": null
+  },
+  {
+    "category": "Flavored Wings",
+    "name": "Buffalo Wings",
+    "description": "",
+    "price": 125,
+    "soldOut": false,
+    "image": "images/flavored-wings/buffalo-wings.jpg"
+  },
+  {
+    "category": "Hot Coffee",
+    "name": "Hot Americano",
+    "description": "",
+    "price": 95,
+    "soldOut": false,
+    "image": null
+  },
+  {
+    "category": "Hot Coffee",
+    "name": "Hot Choco Fudge",
+    "description": "",
+    "price": 125,
+    "soldOut": false,
+    "image": null
+  },
+  {
+    "category": "Hot Coffee",
+    "name": "Hot Pistachio",
+    "description": "",
+    "price": 165,
+    "soldOut": false,
+    "image": null
+  },
+  {
+    "category": "Hot Coffee",
+    "name": "Hot Caramel Machiato",
+    "description": "",
+    "price": 115,
+    "soldOut": false,
+    "image": "images/hot-coffee/hot-caramel-machiato.jpg"
+  },
+  {
+    "category": "Hot Coffee",
+    "name": "Hot Salted Caramel",
+    "description": "",
+    "price": 110,
+    "soldOut": false,
+    "image": null
+  },
+  {
+    "category": "Hot Coffee",
+    "name": "Hot White Mocha",
+    "description": "",
+    "price": 115,
+    "soldOut": false,
+    "image": "images/hot-coffee/hot-white-mocha.jpg"
+  },
+  {
+    "category": "Hot Coffee",
+    "name": "Hot Cappuccino",
+    "description": "",
+    "price": 110,
+    "soldOut": false,
+    "image": null
+  },
+  {
+    "category": "Hot Coffee",
+    "name": "Hot Latte",
+    "description": "",
+    "price": 110,
+    "soldOut": false,
+    "image": null
+  },
+  {
+    "category": "Hot Coffee",
+    "name": "Hot Matcha",
+    "description": "",
+    "price": 165,
+    "soldOut": false,
+    "image": null
+  },
+  {
+    "category": "Hot Coffee",
+    "name": "Hot Spanish Latte",
+    "description": "",
+    "price": 145,
+    "soldOut": false,
+    "image": null
+  },
+  {
+    "category": "Iced Coffee",
+    "name": "Peanut Butter Latte",
+    "description": "",
+    "price": 185,
+    "soldOut": false,
+    "image": "images/iced-coffee/peanut-butter-latte.jpg"
+  },
+  {
+    "category": "Iced Coffee",
+    "name": "Iced Oreo Blast",
+    "description": "",
+    "price": 185,
+    "soldOut": false,
+    "image": null
+  },
+  {
+    "category": "Iced Coffee",
+    "name": "Pistachio Iced Latte",
+    "description": "",
+    "price": 195,
+    "soldOut": false,
+    "image": "images/iced-coffee/pistachio-iced-latte.jpg"
+  },
+  {
+    "category": "Iced Coffee",
+    "name": "Iced Spanish Latte Blast",
+    "description": "",
+    "price": 185,
+    "soldOut": false,
+    "image": "images/iced-coffee/iced-spanish-latte-blast.jpg"
+  },
+  {
+    "category": "Iced Coffee",
+    "name": "iced Spanish Latte",
+    "description": "",
+    "price": 185,
+    "soldOut": false,
+    "image": "images/iced-coffee/iced-spanish-latte.jpg"
+  },
+  {
+    "category": "Iced Coffee",
+    "name": "Iced Americano",
+    "description": "",
+    "price": 110,
+    "soldOut": false,
+    "image": null
+  },
+  {
+    "category": "Iced Coffee",
+    "name": "Iced White Mocha Latte",
+    "description": "",
+    "price": 175,
+    "soldOut": false,
+    "image": "images/iced-coffee/iced-white-mocha-latte.jpg"
+  },
+  {
+    "category": "Iced Coffee",
+    "name": "Iced Chocolate Fudge",
+    "description": "",
+    "price": 175,
+    "soldOut": false,
+    "image": null
+  },
+  {
+    "category": "Iced Coffee",
+    "name": "Biscoff Iced Latte",
+    "description": "",
+    "price": 195,
+    "soldOut": false,
+    "image": null
+  },
+  {
+    "category": "Iced Coffee",
+    "name": "Caramel Iced Latte",
+    "description": "",
+    "price": 195,
+    "soldOut": false,
+    "image": "images/iced-coffee/caramel-iced-latte.jpg"
+  },
+  {
+    "category": "Iced Coffee",
+    "name": "Salted Caramel Iced Latte Blast",
+    "description": "",
+    "price": 165,
+    "soldOut": false,
+    "image": "images/iced-coffee/salted-caramel-iced-latte-blast.jpg"
+  },
+  {
+    "category": "Iced Coffee",
+    "name": "Iced Dirty Matcha",
+    "description": "",
+    "price": 185,
+    "soldOut": false,
+    "image": "images/iced-coffee/iced-dirty-matcha.jpg"
+  },
+  {
+    "category": "Iced Coffee",
+    "name": "Dried Dates Iced Coffee",
+    "description": "",
+    "price": 185,
+    "soldOut": false,
+    "image": "images/iced-coffee/dried-dates-iced-coffee.jpg"
+  },
+  {
+    "category": "Iced Coffee",
+    "name": "Iced Spanish Banana Pudding",
+    "description": "",
+    "price": 185,
+    "soldOut": false,
+    "image": null
+  },
+  {
+    "category": "Iced Coffee",
+    "name": "Iced Salted Caramel",
+    "description": "",
+    "price": 165,
+    "soldOut": false,
+    "image": null
+  },
+  {
+    "category": "Iced Coffee",
+    "name": "Iced Latte Blast",
+    "description": "",
+    "price": 165,
+    "soldOut": false,
+    "image": null
+  },
+  {
+    "category": "Non-Coffee",
+    "name": "Blueberry Milk",
+    "description": "",
+    "price": 145,
+    "soldOut": false,
+    "image": null
+  },
+  {
+    "category": "Non-Coffee",
+    "name": "Strawberry Milk",
+    "description": "",
+    "price": 145,
+    "soldOut": false,
+    "image": null
+  },
+  {
+    "category": "Non-Coffee",
+    "name": "Ube Cloud",
+    "description": "",
+    "price": 155,
+    "soldOut": false,
+    "image": "images/non-coffee/ube-cloud.jpg"
+  },
+  {
+    "category": "Non-Coffee",
+    "name": "Cheesy Mango Cloud",
+    "description": "",
+    "price": 155,
+    "soldOut": false,
+    "image": null
+  },
+  {
+    "category": "Non-Coffee",
+    "name": "White Mocha Milk",
+    "description": "",
+    "price": 145,
+    "soldOut": false,
+    "image": null
+  },
+  {
+    "category": "Non-Coffee",
+    "name": "Cookie Dough Milk",
+    "description": "",
+    "price": 135,
+    "soldOut": false,
+    "image": null
+  },
+  {
+    "category": "Non-Coffee",
+    "name": "Choco Fudge",
+    "description": "",
+    "price": 135,
+    "soldOut": false,
+    "image": null
+  },
+  {
+    "category": "Soda Pop",
+    "name": "Strawberry Soda",
+    "description": "",
+    "price": 85,
+    "soldOut": false,
+    "image": null
+  },
+  {
+    "category": "Soda Pop",
+    "name": "Blueberry Soda",
+    "description": "",
+    "price": 85,
+    "soldOut": false,
+    "image": null
+  },
+  {
+    "category": "Soda Pop",
+    "name": "Mango Soda",
+    "description": "",
+    "price": 95,
+    "soldOut": false,
+    "image": null
+  },
+  {
+    "category": "Soda Pop",
+    "name": "Passion Fruit & Mango Soda",
+    "description": "",
+    "price": 110,
+    "soldOut": false,
+    "image": "images/soda-pop/passion-fruit-and-mango-soda.jpg"
+  },
+  {
+    "category": "Tea",
+    "name": "Sikwate",
+    "description": "",
+    "price": 110,
+    "soldOut": false,
+    "image": "images/tea/sikwate.jpg"
+  },
+  {
+    "category": "Tea",
+    "name": "Turmeric Tea",
+    "description": "",
+    "price": 75,
+    "soldOut": false,
+    "image": null
+  },
+  {
+    "category": "Tea",
+    "name": "Salabat",
+    "description": "",
+    "price": 75,
+    "soldOut": false,
+    "image": null
+  },
+  {
+    "category": "Short Order",
+    "name": "Fried Chicken",
+    "description": "Available from 11am-9pm Daily",
+    "price": 295,
+    "soldOut": false,
+    "image": "images/short-order/fried-chicken.jpg"
+  },
+  {
+    "category": "Short Order",
+    "name": "Buttered Garlic Shrimp",
+    "description": "Available from 11am-9pm Daily",
+    "price": 295,
+    "soldOut": false,
+    "image": null
+  },
+  {
+    "category": "Short Order",
+    "name": "Fried Shrimp",
+    "description": "Available from 11am-9pm Daily",
+    "price": 295,
+    "soldOut": false,
+    "image": null
+  },
+  {
+    "category": "Short Order",
+    "name": "Shrimp Sinigang",
+    "description": "Available from 11am-9pm Daily",
+    "price": 295,
+    "soldOut": false,
+    "image": null
+  },
+  {
+    "category": "Short Order",
+    "name": "Canton - Chicken",
+    "description": "Available from 11am-9pm Daily",
+    "price": 245,
+    "soldOut": false,
+    "image": null
+  },
+  {
+    "category": "Short Order",
+    "name": "Canton - Shrimp",
+    "description": "Available from 11am-9pm Daily",
+    "price": 295,
+    "soldOut": false,
+    "image": null
+  },
+  {
+    "category": "Short Order",
+    "name": "Native Chicken Sabaw",
+    "description": "Available from 11am-9pm Daily",
+    "price": 350,
+    "soldOut": false,
+    "image": null
+  },
+  {
+    "category": "Short Order",
+    "name": "Talong Salad",
+    "description": "Available from 11am-9pm Daily",
+    "price": 195,
+    "soldOut": false,
+    "image": null
+  },
+  {
+    "category": "Short Order",
+    "name": "Fish Fillet",
+    "description": "Available from 11am-9pm Daily",
+    "price": 295,
+    "soldOut": false,
+    "image": null
+  },
+  {
+    "category": "Matcha Series",
+    "name": "Cheesy Mango Matcha (12 oz)",
+    "description": "",
+    "price": 150,
+    "soldOut": false,
+    "image": "images/matcha-series/cheesy-mango-matcha-12-oz.jpg"
+  },
+  {
+    "category": "Matcha Series",
+    "name": "Cheesy Mango Matcha (16 oz)",
+    "description": "",
+    "price": 195,
+    "soldOut": false,
+    "image": "images/matcha-series/cheesy-mango-matcha-16-oz.jpg"
+  },
+  {
+    "category": "Matcha Series",
+    "name": "Oreo Matcha (12 oz)",
+    "description": "",
+    "price": 150,
+    "soldOut": false,
+    "image": "images/matcha-series/oreo-matcha-12-oz.jpg"
+  },
+  {
+    "category": "Matcha Series",
+    "name": "Oreo Matcha (16 oz)",
+    "description": "",
+    "price": 195,
+    "soldOut": false,
+    "image": "images/matcha-series/oreo-matcha-16-oz.jpg"
+  },
+  {
+    "category": "Matcha Series",
+    "name": "White Mocha Matcha (12 oz)",
+    "description": "",
+    "price": 145,
+    "soldOut": false,
+    "image": "images/matcha-series/white-mocha-matcha-12-oz.jpg"
+  },
+  {
+    "category": "Matcha Series",
+    "name": "White Mocha Matcha (16 oz)",
+    "description": "",
+    "price": 185,
+    "soldOut": false,
+    "image": "images/matcha-series/white-mocha-matcha-16-oz.jpg"
+  },
+  {
+    "category": "Matcha Series",
+    "name": "Blue Berry Matcha (12 oz)",
+    "description": "",
+    "price": 145,
+    "soldOut": false,
+    "image": "images/matcha-series/blue-berry-matcha-12-oz.jpg"
+  },
+  {
+    "category": "Matcha Series",
+    "name": "Blue Berry Matcha (16 oz)",
+    "description": "",
+    "price": 175,
+    "soldOut": false,
+    "image": "images/matcha-series/blue-berry-matcha-16-oz.jpg"
+  },
+  {
+    "category": "Matcha Series",
+    "name": "Cookie Dough Matcha (12 oz)",
+    "description": "",
+    "price": 145,
+    "soldOut": false,
+    "image": "images/matcha-series/cookie-dough-matcha-12-oz.jpg"
+  },
+  {
+    "category": "Matcha Series",
+    "name": "Cookie Dough Matcha (16 oz)",
+    "description": "",
+    "price": 175,
+    "soldOut": false,
+    "image": "images/matcha-series/cookie-dough-matcha-16-oz.jpg"
+  },
+  {
+    "category": "Matcha Series",
+    "name": "Strawberry Matcha (12 oz)",
+    "description": "",
+    "price": 145,
+    "soldOut": false,
+    "image": "images/matcha-series/strawberry-matcha-12-oz.jpg"
+  },
+  {
+    "category": "Matcha Series",
+    "name": "Strawberry Matcha (16 oz)",
+    "description": "",
+    "price": 185,
+    "soldOut": false,
+    "image": "images/matcha-series/strawberry-matcha-16-oz.jpg"
+  },
+  {
+    "category": "Matcha Series",
+    "name": "Coconut Matcha (12 oz)",
+    "description": "",
+    "price": 145,
+    "soldOut": false,
+    "image": "images/matcha-series/coconut-matcha-12-oz.jpg"
+  },
+  {
+    "category": "Matcha Series",
+    "name": "Coconut Matcha (16 oz)",
+    "description": "",
+    "price": 175,
+    "soldOut": false,
+    "image": "images/matcha-series/coconut-matcha-16-oz.jpg"
+  },
+  {
+    "category": "Matcha Series",
+    "name": "Pistachio Matcha (12 oz)",
+    "description": "",
+    "price": 220,
+    "soldOut": false,
+    "image": "images/matcha-series/pistachio-matcha-12-oz.jpg"
+  },
+  {
+    "category": "Matcha Series",
+    "name": "Pistachio Matcha (16 oz)",
+    "description": "",
+    "price": 245,
+    "soldOut": false,
+    "image": "images/matcha-series/pistachio-matcha-16-oz.jpg"
+  },
+  {
+    "category": "Matcha Series",
+    "name": "Matcha Iced (12 oz)",
+    "description": "",
+    "price": 185,
+    "soldOut": false,
+    "image": "images/matcha-series/matcha-iced-12-oz.jpg"
+  },
+  {
+    "category": "Matcha Series",
+    "name": "Matcha Iced (16 oz)",
+    "description": "",
+    "price": 220,
+    "soldOut": false,
+    "image": "images/matcha-series/matcha-iced-16-oz.jpg"
+  },
+  {
+    "category": "Matcha Series",
+    "name": "Ube Matcha (12 oz)",
+    "description": "",
+    "price": 145,
+    "soldOut": false,
+    "image": "images/matcha-series/ube-matcha-12-oz.jpg"
+  },
+  {
+    "category": "Matcha Series",
+    "name": "Ube Matcha (16 oz)",
+    "description": "",
+    "price": 185,
+    "soldOut": false,
+    "image": "images/matcha-series/ube-matcha-16-oz.jpg"
+  },
+  {
+    "category": "Frappe Series",
+    "name": "Matcha Frappe",
+    "description": "",
+    "price": 220,
+    "soldOut": false,
+    "image": "images/frappe-series/matcha-frappe.jpg"
+  },
+  {
+    "category": "Frappe Series",
+    "name": "Mango Frappe",
+    "description": "",
+    "price": 185,
+    "soldOut": false,
+    "image": "images/frappe-series/mango-frappe.jpg"
+  },
+  {
+    "category": "Frappe Series",
+    "name": "Pistachio Frappe",
+    "description": "",
+    "price": 245,
+    "soldOut": false,
+    "image": "images/frappe-series/pistachio-frappe.jpg"
+  },
+  {
+    "category": "Frappe Series",
+    "name": "Strawberry Frappe",
+    "description": "",
+    "price": 185,
+    "soldOut": false,
+    "image": null
+  },
+  {
+    "category": "Frappe Series",
+    "name": "Blueberry Frappe",
+    "description": "",
+    "price": 185,
+    "soldOut": false,
+    "image": null
+  },
+  {
+    "category": "Frappe Series",
+    "name": "Ube Frappe",
+    "description": "",
+    "price": 185,
+    "soldOut": false,
+    "image": null
+  },
+  {
+    "category": "Frappe Series",
+    "name": "Avocado Frappe",
+    "description": "",
+    "price": 175,
+    "soldOut": false,
+    "image": null
+  },
+  {
+    "category": "Frappe Series",
+    "name": "Dragon Fruit Frappe",
+    "description": "",
+    "price": 175,
+    "soldOut": false,
+    "image": "images/frappe-series/dragon-fruit-frappe.jpg"
+  },
+  {
+    "category": "Frappe Series",
+    "name": "Banana Pudding Frappe",
+    "description": "",
+    "price": 175,
+    "soldOut": false,
+    "image": "images/frappe-series/banana-pudding-frappe.jpg"
+  },
+  {
+    "category": "Banana Pudding Series",
+    "name": "Cheesy Mango Pudding",
+    "description": "",
+    "price": 245,
+    "soldOut": false,
+    "image": "images/banana-pudding-series/cheesy-mango-pudding.jpg"
+  },
+  {
+    "category": "Banana Pudding Series",
+    "name": "Iced Matcha Pudding",
+    "description": "",
+    "price": 260,
+    "soldOut": false,
+    "image": "images/banana-pudding-series/iced-matcha-pudding.jpg"
+  },
+  {
+    "category": "Banana Pudding Series",
+    "name": "Pistachio Banana Pudding",
+    "description": "",
+    "price": 255,
+    "soldOut": false,
+    "image": "images/banana-pudding-series/pistachio-banana-pudding.jpg"
+  },
+  {
+    "category": "Banana Pudding Series",
+    "name": "Chocolate Pudding",
+    "description": "",
+    "price": 190,
+    "soldOut": false,
+    "image": "images/banana-pudding-series/chocolate-pudding.jpg"
+  },
+  {
+    "category": "Banana Pudding Series",
+    "name": "Oreo Iced Banana Pudding",
+    "description": "",
+    "price": 235,
+    "soldOut": false,
+    "image": null
+  },
+  {
+    "category": "Banana Pudding Series",
+    "name": "Ube Pudding",
+    "description": "",
+    "price": 235,
+    "soldOut": false,
+    "image": null
+  },
+  {
+    "category": "Banana Pudding Series",
+    "name": "Iced Latte Blast Pudding",
+    "description": "",
+    "price": 255,
+    "soldOut": false,
+    "image": null
+  },
+  {
+    "category": "Banana Pudding Series",
+    "name": "Banana Pudding",
+    "description": "",
+    "price": 165,
+    "soldOut": false,
+    "image": null
+  },
+  {
+    "category": "Pastry",
+    "name": "Double Banana Muffin",
+    "description": "",
+    "price": 75,
+    "soldOut": true,
+    "image": "images/pastry/double-banana-muffin.jpg"
+  },
+  {
+    "category": "Pastry",
+    "name": "S'mores",
+    "description": "",
+    "price": 55,
+    "soldOut": false,
+    "image": null
+  },
+  {
+    "category": "Pastry",
+    "name": "Banana Muffin",
+    "description": "",
+    "price": 55,
+    "soldOut": false,
+    "image": null
+  },
+  {
+    "category": "Pastry",
+    "name": "Burnt Matcha Cheesecake",
+    "description": "",
+    "price": 125,
+    "soldOut": false,
+    "image": null
+  }
+]

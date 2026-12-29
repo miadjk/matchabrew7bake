@@ -1,0 +1,322 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cream: #faf8f0;
+  --color-foam: #f0f4e4;
+  --color-sage: #dde8c8;
+  --color-matcha: #a9c47f;
+  --color-leaf: #55793f;
+  --color-ink: #2f4e3f;
+  --color-blush: #f3d9d3;
+
+  --font-display: var(--font-anton), "Arial Narrow", Impact, sans-serif;
+  --font-sans: var(--font-dm-sans), system-ui, sans-serif;
+  --font-hand: var(--font-caveat), "Segoe Print", cursive;
+
+  --radius-card: 24px;
+  --shadow-soft: 0 10px 30px -14px rgb(47 78 63 / 0.22);
+  --shadow-lift: 0 18px 40px -16px rgb(47 78 63 / 0.32);
+  --ease-soft: cubic-bezier(0.22, 0.8, 0.3, 1);
+}
+
+@layer base {
+  html {
+    background: var(--color-cream);
+    color: var(--color-ink);
+    scroll-padding-top: 72px;
+    -webkit-tap-highlight-color: transparent;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
+  }
+  html:has(dialog[open]) {
+    overflow: hidden;
+    scrollbar-gutter: stable;
+  }
+  body {
+    font-family: var(--font-sans);
+    overflow-x: clip;
+  }
+  button,
+  [role="button"] {
+    cursor: pointer;
+  }
+  :focus-visible {
+    outline: 3px solid var(--color-leaf);
+    outline-offset: 3px;
+  }
+  ::selection {
+    background: var(--color-matcha);
+    color: var(--color-ink);
+  }
+}
+
+@utility wrap {
+  width: 100%;
+  max-width: 1320px;
+  margin-inline: auto;
+  padding-inline: 20px;
+  @media (width >= 48rem) {
+    padding-inline: 36px;
+  }
+}
+
+@utility headline {
+  font-family: var(--font-display);
+  font-weight: 400;
+  text-transform: uppercase;
+  line-height: 1.04;
+  text-wrap: balance;
+}
+
+@utility h-section {
+  font-size: clamp(2.5rem, 1.6rem + 3.9vw, 5rem);
+}
+
+@utility arch {
+  border-radius: 999px 999px 28px 28px;
+}
+
+/* Swipe row that bleeds to the screen edge */
+@utility swipe {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-padding-inline: 20px;
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@utility dotted {
+  background-image: radial-gradient(rgb(85 121 63 / 0.26) 1.1px, transparent 1.2px);
+  background-size: 22px 22px;
+}
+
+/* ---------- Photo placeholder ---------- */
+
+.shimmer {
+  background: linear-gradient(100deg, #e6eed6 35%, #f3f7ea 50%, #e6eed6 65%) 0 0 / 250% 100%;
+}
+
+/* ---------- Reveal on scroll ----------
+   Content is visible by default. <Reveals /> hides only what is still below
+   the screen, so nothing is lost if JavaScript is slow or never runs. */
+
+[data-reveal][data-state="wait"] {
+  opacity: 0;
+  transform: translateY(22px);
+}
+[data-reveal][data-state="in"] {
+  transition:
+    opacity 0.5s var(--ease-soft),
+    transform 0.5s var(--ease-soft);
+}
+
+.line {
+  display: block;
+  overflow: clip;
+  overflow-clip-margin: 0.04em;
+}
+.line > span {
+  display: block;
+}
+[data-lines][data-state="wait"] .line > span {
+  transform: translateY(110%);
+}
+[data-lines][data-state="in"] .line > span {
+  transition: transform 0.48s var(--ease-soft);
+  transition-delay: calc(var(--i) * 80ms);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .shimmer {
+    animation: shimmer 1.6s linear infinite;
+  }
+  .hero-line > span {
+    animation: line-up 0.55s var(--ease-soft) both;
+    animation-delay: calc(var(--i) * 90ms + var(--hero-wait, 0ms));
+  }
+  .hero-fade {
+    animation: rise 0.5s var(--ease-soft) both;
+    animation-delay: calc(180ms + var(--hero-wait, 0ms));
+  }
+  html[data-loader] {
+    --hero-wait: 1350ms;
+  }
+  .spin-slow {
+    animation: spin 26s linear infinite;
+  }
+  .marquee {
+    animation: marquee 46s linear infinite;
+  }
+  .marquee-wrap:hover .marquee {
+    animation-play-state: paused;
+  }
+}
+
+@keyframes shimmer {
+  from {
+    background-position: 120% 0;
+  }
+  to {
+    background-position: -30% 0;
+  }
+}
+@keyframes line-up {
+  from {
+    transform: translateY(110%);
+  }
+}
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+}
+@keyframes marquee {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* ---------- Loading screen ----------
+   Pure CSS, so it always finishes on time: 1.75s from first paint to gone. */
+
+.loader {
+  display: none;
+}
+@media (prefers-reduced-motion: no-preference) {
+  html[data-loader] .loader {
+    display: grid;
+    animation: loader-lift 0.45s cubic-bezier(0.7, 0, 0.25, 1) 1.3s both;
+  }
+  .loader-tea {
+    animation: loader-fill 1.05s cubic-bezier(0.4, 0, 0.3, 1) 0.1s both;
+  }
+  .loader-whisk {
+    transform-box: view-box;
+    transform-origin: 100px 104px;
+    animation: loader-stir 0.42s ease-in-out infinite alternate;
+  }
+  .loader-spark {
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: loader-pop 0.35s var(--ease-soft) 0.95s both;
+  }
+}
+@keyframes loader-lift {
+  to {
+    transform: translateY(-102%);
+    visibility: hidden;
+  }
+}
+@keyframes loader-fill {
+  from {
+    transform: translateY(66px);
+  }
+}
+@keyframes loader-stir {
+  from {
+    transform: translateX(-13px) rotate(-7deg);
+  }
+  to {
+    transform: translateX(13px) rotate(7deg);
+  }
+}
+@keyframes loader-pop {
+  from {
+    transform: scale(0);
+  }
+}
+
+/* ---------- Dialogs ---------- */
+
+dialog.modal {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  background: transparent;
+  color: inherit;
+  overflow: hidden;
+}
+dialog.modal::backdrop {
+  background: transparent;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .modal-shade {
+    animation: fade 0.25s ease both;
+  }
+  .modal-panel {
+    animation: panel-in 0.36s var(--ease-soft) both;
+  }
+  .modal[data-closing] .modal-shade {
+    animation: fade 0.2s ease reverse both;
+  }
+  .modal[data-closing] .modal-panel {
+    animation: panel-out 0.2s ease-in both;
+  }
+}
+.modal-panel {
+  --from: translateY(100%);
+}
+@media (width >= 48rem) {
+  .modal-panel {
+    --from: translateY(24px) scale(0.98);
+  }
+}
+.modal-panel[data-kind="fade"] {
+  --from: translateY(-12px);
+}
+@keyframes fade {
+  from {
+    opacity: 0;
+  }
+}
+@keyframes panel-in {
+  from {
+    transform: var(--from);
+    opacity: 0.2;
+  }
+}
+@keyframes panel-out {
+  to {
+    transform: var(--from);
+    opacity: 0;
+  }
+}
+
+/* ---------- Mood cards ---------- */
+
+@media (prefers-reduced-motion: no-preference) {
+  .deck-back {
+    animation: shuffle 0.6s ease-in-out;
+    animation-delay: calc(var(--i) * 50ms);
+  }
+  .deck-front {
+    animation: deal 0.48s var(--ease-soft) 0.5s both;
+  }
+  .fade-in {
+    animation: rise 0.35s var(--ease-soft) both;
+  }
+}
+@keyframes shuffle {
+  25% {
+    transform: translateX(calc(var(--dir) * 34%)) rotate(calc(var(--dir) * 11deg));
+  }
+  55% {
+    transform: translateX(calc(var(--dir) * -20%)) rotate(calc(var(--dir) * -7deg));
+  }
+}
+@keyframes deal {
+  from {
+    opacity: 0;
+    transform: perspective(900px) rotateY(80deg) scale(0.94);
+  }
+}
