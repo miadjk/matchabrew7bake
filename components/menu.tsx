@@ -107,12 +107,12 @@ function Tabs({ active, onSelect }: { active: number | null; onSelect: (index: n
       ref={row}
       role="group"
       aria-label="Menu sections"
-      className="swipe relative snap-none! px-5 py-2.5 motion-safe:scroll-smooth md:px-9 xl:mx-auto xl:max-w-[1320px]"
+      className="swipe relative snap-none! py-2 motion-safe:scroll-smooth max-md:px-2 md:px-5 xl:mx-auto xl:max-w-[1320px]"
     >
       <span
         ref={glow}
         aria-hidden="true"
-        className="absolute left-0 top-2.5 h-11 rounded-full bg-matcha opacity-0 motion-safe:transition-[width,transform,opacity] motion-safe:duration-300 motion-safe:ease-soft"
+        className="absolute bottom-0 left-0 h-[3px] rounded-full bg-ink opacity-0 motion-safe:transition-[width,transform,opacity] motion-safe:duration-300 motion-safe:ease-soft"
       />
       {tabs.map((tab, i) => (
         <button
@@ -120,7 +120,7 @@ function Tabs({ active, onSelect }: { active: number | null; onSelect: (index: n
           type="button"
           aria-pressed={i === active}
           onClick={() => onSelect(i)}
-          className="relative min-h-11 shrink-0 rounded-full px-5 font-semibold outline-offset-[-3px]!"
+          className="relative min-h-11 shrink-0 px-4 font-medium text-ink/85 transition-colors aria-pressed:font-semibold aria-pressed:text-ink hover:text-ink outline-offset-[-3px]!"
         >
           {tab.label}
         </button>
@@ -200,7 +200,7 @@ export function FullMenu() {
                 setQuery("");
                 input.current?.focus();
               }}
-              className="absolute right-1 top-1 grid size-11 place-items-center rounded-full hover:bg-sage"
+              className="absolute right-1 top-1 grid size-11 place-items-center rounded-full hover:bg-ink/5"
             >
               <X size={18} aria-hidden="true" />
             </button>
@@ -230,7 +230,7 @@ export function FullMenu() {
                   setShown(PAGE);
                 }}
                 className={`min-h-11 rounded-full border px-4 text-[15px] font-medium transition-colors duration-200 ${
-                  chip === c ? "border-ink bg-foam" : "border-ink/20 hover:border-ink/60"
+                  chip === c ? "border-ink" : "border-ink/20 hover:border-ink/60"
                 }`}
               >
                 {c ?? "All"}

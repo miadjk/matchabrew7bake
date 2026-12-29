@@ -20,7 +20,7 @@ export function Photo({ src, alt, sizes, preload, className = "", imageClassName
   const zoom = cutoutZoom(src);
   return (
     <span
-      className={`relative isolate block overflow-hidden ${loaded === src ? "bg-sage" : "shimmer"} ${className}`}
+      className={`relative isolate block overflow-hidden ${loaded === src ? "bg-oat" : "shimmer"} ${className}`}
     >
       <Image
         src={src}

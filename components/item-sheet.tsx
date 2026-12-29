@@ -2,14 +2,12 @@
 
 import { useDragControls } from "motion/react";
 import * as m from "motion/react-m";
-import { ArrowUpRight, Clock, X } from "lucide-react";
+import { Clock, X } from "lucide-react";
 import { useState } from "react";
 import { peso, type Pick, type Product } from "@/lib/menu";
-import { site } from "@/lib/site";
 import { useReduced } from "@/lib/hooks";
 import { Modal } from "./modal";
 import { Photo } from "./photo";
-import { PillLink } from "./ui";
 
 export function SizeToggle({
   product,
@@ -22,7 +20,7 @@ export function SizeToggle({
 }) {
   if (product.sizes.length < 2) return null;
   return (
-    <div role="group" aria-label={`Size for ${product.name}`} className="flex rounded-full bg-foam">
+    <div role="group" aria-label={`Size for ${product.name}`} className="flex rounded-full border border-ink/15">
       {product.sizes.map((s, i) => (
         <button
           key={s.label}
@@ -30,7 +28,7 @@ export function SizeToggle({
           aria-pressed={i === size}
           onClick={() => onChange(i)}
           className={`min-h-11 flex-1 rounded-full px-3 text-sm font-semibold transition-colors duration-200 ${
-            i === size ? "bg-matcha" : "hover:bg-sage"
+            i === size ? "bg-ink/8" : "font-medium! text-ink/85 hover:bg-ink/4"
           }`}
         >
           {s.label}
@@ -85,7 +83,7 @@ export function ItemSheet({ pick, onClose }: { pick: Pick; onClose: () => void }
                   />
                 )}
               </div>
-              <div className="flex flex-col p-6 pb-8 md:p-9">
+              <div className="flex flex-col p-6 pb-10 md:justify-center md:p-9">
                 <p className="text-sm font-medium text-ink/85">{product.category}</p>
                 <h3 className="headline mt-2 text-4xl md:text-5xl">{product.name}</h3>
                 <p className="mt-4 flex items-center gap-3 text-2xl font-semibold" aria-live="polite">
@@ -101,11 +99,6 @@ export function ItemSheet({ pick, onClose }: { pick: Pick; onClose: () => void }
                     <SizeToggle product={product} size={size} onChange={setSize} />
                   </div>
                 )}
-                <div className="mt-8 md:mt-auto md:pt-8">
-                  <PillLink href={site.orderOnline} className="w-full">
-                    Order online <ArrowUpRight size={18} aria-hidden="true" />
-                  </PillLink>
-                </div>
               </div>
             </m.div>
             <button

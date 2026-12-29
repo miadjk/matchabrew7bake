@@ -26,7 +26,7 @@ export function Visit() {
   const { address, hours, phone, delivery } = site;
   return (
     <section id="visit" aria-labelledby="visit-title" className="bg-foam py-20 md:py-28">
-      <div className="wrap grid gap-12 lg:grid-cols-[1fr_1.25fr] lg:gap-16">
+      <div className="wrap grid gap-12 lg:grid-cols-2 lg:items-center lg:gap-16">
         <div>
           <Headline id="visit-title" lines={["Come say hi"]} />
           <OpenStatus className="mt-6" />
@@ -46,15 +46,6 @@ export function Visit() {
             </Detail>
             <Detail icon={<Bike {...icon} />} label="Delivery">
               {delivery.hours}. {delivery.fee}.
-              <br />
-              <a
-                href={site.orderOnline}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex min-h-11 min-w-11 whitespace-nowrap items-center underline decoration-matcha decoration-2 underline-offset-4 hover:decoration-leaf"
-              >
-                Order online
-              </a>
             </Detail>
           </dl>
           <div className="mt-4 flex flex-wrap gap-3">
@@ -70,26 +61,26 @@ export function Visit() {
           </div>
         </div>
 
-        <div className="grid gap-5 sm:grid-cols-2 lg:items-stretch">
-          <figure data-reveal="">
-            <Photo
-              src={photos.storefrontDay.src}
-              alt={photos.storefrontDay.alt}
-              sizes="(min-width: 1024px) 340px, (min-width: 640px) 45vw, 90vw"
-              className="arch aspect-[3/4] sm:aspect-auto sm:h-[520px] lg:h-[620px]"
-            />
-            <figcaption className="mt-3 px-1 text-[15px]">Look for this sign on the highway.</figcaption>
-          </figure>
-          <div className="h-[380px] overflow-hidden rounded-[28px] bg-sage sm:h-[520px] lg:h-[620px]">
-            <iframe
-              src={mapEmbedUrl}
-              title={`Map to ${site.name}`}
-              loading="lazy"
-              referrerPolicy="no-referrer-when-downgrade"
-              className="size-full border-0"
-              allowFullScreen
-            />
-          </div>
+        <figure data-reveal="" className="mx-auto w-full max-w-[460px]">
+          <Photo
+            src={photos.storefrontDay.src}
+            alt={photos.storefrontDay.alt}
+            sizes="(min-width: 520px) 460px, 90vw"
+            className="arch aspect-[3/4]"
+          />
+          <figcaption className="mt-3 px-1 text-[15px]">Look for this sign on the highway.</figcaption>
+        </figure>
+      </div>
+      <div className="wrap mt-12 md:mt-16">
+        <div className="h-[380px] overflow-hidden rounded-[28px] bg-oat md:h-[480px]">
+          <iframe
+            src={mapEmbedUrl}
+            title={`Map to ${site.name}, ${address.street}, ${address.landmark}`}
+            loading="lazy"
+            referrerPolicy="no-referrer-when-downgrade"
+            className="size-full border-0"
+            allowFullScreen
+          />
         </div>
       </div>
     </section>
@@ -120,11 +111,6 @@ export function Footer() {
               <li>
                 <a href={site.facebook} target="_blank" rel="noopener noreferrer" className={link}>
                   Facebook
-                </a>
-              </li>
-              <li>
-                <a href={site.orderOnline} target="_blank" rel="noopener noreferrer" className={link}>
-                  Order online
                 </a>
               </li>
             </ul>

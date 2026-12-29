@@ -1,11 +1,11 @@
 "use client";
 
-import { ArrowUpRight, MapPin, Menu, MessageCircle, UtensilsCrossed, X } from "lucide-react";
+import { MapPin, Menu, MessageCircle, UtensilsCrossed, X } from "lucide-react";
 import { useEffect, useState } from "react";
-import { directionsUrl, navLinks, site } from "@/lib/site";
+import { directionsUrl, headerLinks, navLinks, site } from "@/lib/site";
 import { Modal } from "./modal";
 import { OpenStatus } from "./open-status";
-import { Logo, PillLink } from "./ui";
+import { Logo } from "./ui";
 
 /** Which section is on screen, and how far the page has moved. */
 function useScrollSpy() {
@@ -76,13 +76,13 @@ export function Nav() {
           </a>
 
           <ul className="hidden items-center gap-1 lg:flex">
-            {navLinks.map(({ id, label }) => (
+            {headerLinks.map(({ id, label }) => (
               <li key={id}>
                 <a
                   href={`#${id}`}
                   aria-current={active === id ? "true" : undefined}
-                  className={`flex min-h-11 items-center rounded-full px-4 text-[15px] font-medium transition-colors duration-200 ${
-                    active === id ? "bg-matcha/55" : "hover:bg-matcha/25"
+                  className={`flex min-h-11 items-center px-4 text-[15px] font-medium underline decoration-2 underline-offset-8 transition-colors duration-200 ${
+                    active === id ? "decoration-ink" : "decoration-transparent hover:decoration-ink/30"
                   }`}
                 >
                   {label}
@@ -91,16 +91,13 @@ export function Nav() {
             ))}
           </ul>
 
-          <div className="flex items-center gap-2">
-            <PillLink href={site.orderOnline} className="min-h-11! px-5! max-sm:hidden">
-              Order online
-            </PillLink>
+          <div className="lg:hidden">
             <button
               type="button"
               onClick={() => setMenuOpen(true)}
               aria-label="Open menu"
               aria-haspopup="dialog"
-              className="grid size-12 place-items-center rounded-full bg-cream lg:hidden"
+              className="grid size-12 place-items-center rounded-full bg-cream"
             >
               <Menu size={22} aria-hidden="true" />
             </button>
@@ -109,7 +106,7 @@ export function Nav() {
       </header>
 
       {menuOpen && (
-        <Modal label="Site menu" onClose={() => setMenuOpen(false)} shade="bg-foam">
+        <Modal label="Site menu" onClose={() => setMenuOpen(false)} shade="bg-cream">
           {(close) => (
             <div data-kind="fade" className="modal-panel relative flex h-full flex-col overflow-y-auto">
               <div className="wrap flex h-[84px] shrink-0 items-center justify-between">
@@ -118,13 +115,13 @@ export function Nav() {
                   type="button"
                   onClick={close}
                   aria-label="Close menu"
-                  className="grid size-12 place-items-center rounded-full bg-cream"
+                  className="grid size-12 place-items-center rounded-full bg-foam"
                 >
                   <X size={22} aria-hidden="true" />
                 </button>
               </div>
               <ul className="wrap my-auto py-6">
-                {navLinks.map(({ id, label }) => (
+                {headerLinks.map(({ id, label }) => (
                   <li key={id} className="border-b border-ink/12">
                     <a
                       href={`#${id}`}
@@ -138,10 +135,7 @@ export function Nav() {
                 ))}
               </ul>
               <div className="wrap flex flex-wrap items-center gap-3 pb-8">
-                <PillLink href={site.orderOnline}>
-                  Order online <ArrowUpRight size={18} aria-hidden="true" />
-                </PillLink>
-                <OpenStatus />
+                <OpenStatus className="bg-foam!" />
               </div>
             </div>
           )}
